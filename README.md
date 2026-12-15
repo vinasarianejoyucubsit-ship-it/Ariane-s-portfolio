@@ -1,2 +1,2 @@
-# Ariane-s-portfolio
-USING HTML AND CSS
+# ariane-s-portfolio
+using html and css
